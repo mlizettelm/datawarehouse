@@ -1,0 +1,3 @@
+/.venv/**/*
+# Datos sintéticos
+syn_data/   
